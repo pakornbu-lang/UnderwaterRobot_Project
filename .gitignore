@@ -1,0 +1,11 @@
+# วิดีโอและ log ทดสอบที่มีขนาดใหญ่
+videos/
+logs/
+*.avi
+*.mp4
+*.csv
+
+# ไฟล์แคชของ Python และ VS Code
+__pycache__/
+*.pyc
+.vscode/
